@@ -1,4 +1,4 @@
-import { CvSection } from '../CvSection.jsx';
+import { CvSection } from './CvSection.jsx';
 
 export function Cv({ sections, data, onClick }) {
   const generalInfo = sectionInfo(0);
