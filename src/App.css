@@ -1,0 +1,9 @@
+.cv-field {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.cv-field p {
+  font-size: 1.15rem;
+}
